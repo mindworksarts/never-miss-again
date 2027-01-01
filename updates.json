@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "2026-11-02",
-  "generated": "2026-11-02T16:10:00Z",
-  "note": "Monthly deep sweep: 32 new opportunities incl. Code:ART Palo Alto ($20k, closes 16 Nov) and Edmonton StreetFest (15 Nov); Reykjavik date confirmed; Expo 2027 watch.",
+  "version": "2027-01-01",
+  "generated": "2027-01-01T00:40:00Z",
+  "note": "Expo 2027 Belgrade: Skyevents contact confirmed, Collaborator Open Call added.",
   "dateChanges": [
     {
       "id": "alf",
@@ -6753,6 +6753,60 @@
       "sources": [
         "https://samsearch.co/gov-explore/sled/furnish-and-manage-drone-show-for-150th-anniversary-celebration/TAMU-RFP-26-4974"
       ]
+    },
+    {
+      "id": "expo-2027-collaborator-open-call",
+      "name": "Expo 2027 Belgrade — Collaborator Open Call (Global Pavilion)",
+      "org": "EXPO 2027 d.o.o. Beograd",
+      "city": "Belgrade",
+      "country": "Serbia",
+      "region": "Europe",
+      "category": "megaevent",
+      "tier": "flagship",
+      "website": "https://expobelgrade2027.org/en/experience/collaboration-open-call",
+      "applyUrl": "https://expobelgrade2027.org/en/experience/collaboration-open-call",
+      "applyLabel": "Download form, email to theglobalpavilion@expobelgrade2027.org",
+      "status": "open",
+      "deadline": "2027-01-31",
+      "deadlineConfidence": "confirmed",
+      "eventWindow": "2027-05-15 to 2027-08-15",
+      "money": "Budget not published. Nothing stated about fees, payment or commercial terms.",
+      "basis": "Submissions opened September 2026; deadline 31 January 2027 published on the page. No time of day or time zone given.",
+      "moneyTier": "unknown",
+      "fit": 2,
+      "what": "The only genuinely open, dated Expo 2027 call found. It seeks proven initiatives that use play, sport or music to respond to contemporary challenges. Selected contributions may become part of the curated Global Pavilion experience.",
+      "selection": "Reviewed and curated by EXPO 2027 Belgrade. Submitting does not guarantee selection.",
+      "scale": "Global Pavilion, within a 93 day exhibition expecting around 8,000 events.",
+      "requirements": "A short description of the initiative, the challenge it responds to, EVIDENCE OF IMPACT AND RESULTS, how play, sport or music contributes, and supporting materials with rights and permissions. There is also a mandatory declaration on grounds for exclusion.",
+      "intel": "IMPORTANT: this is not a booking route for an act. It is for organisations with an existing initiative that is already working and has demonstrable impact. Eligibility names universities, research institutions, NGOs, cities, public institutions, foundations, cultural organisations, communities and businesses, plus individuals where applicable. Singularity as a performance does not fit. The one angle that might is the educational drone programming workshop, but only if it genuinely runs and has results behind it. No nationality or residency rule is stated, so a US applicant is not excluded on the page.",
+      "warning": "Fit is 2 because the call wants a proven social initiative, not a show. Do not burn effort here unless the workshop has a real track record. The page names both an online form and an emailed downloadable form, and the online form URL was not visible.",
+      "spec": {
+        "mediums": [
+          "performance",
+          "interactive",
+          "led",
+          "drone"
+        ],
+        "format": "proposal",
+        "env": "either",
+        "runDays": 93,
+        "themes": [
+          "play",
+          "sport",
+          "music",
+          "social impact"
+        ],
+        "gates": {
+          "residency": "USA-ok",
+          "note": "No nationality rule stated"
+        },
+        "payMin": null,
+        "payMax": null
+      },
+      "sources": [
+        "https://expobelgrade2027.org/en/experience/collaboration-open-call",
+        "https://expobelgrade2027.org/en/contact"
+      ]
     }
   ],
   "insights": [
@@ -9182,18 +9236,25 @@
     ],
     "expo-belgrade-skyevents-artists-framework": [
       {
-        "name": "Expo 2027 commercial office",
-        "role": "Partnerships / commercialisation",
-        "channel": "komercijalizacija@expobelgrade2027.org",
+        "name": "SKYEVENTS D.O.O.",
+        "role": "Awarded prime for artist and performer engagement at Expo 2027. THIS IS THE BUYER.",
+        "channel": "office@skyevents.rs",
         "type": "email",
-        "note": "Published on Expo 'Play with us' sponsor page; ask for the Skyevents programming contact"
+        "note": "Published on skyevents.rs. Phone +381 11 3444 747. Dimitrija Tucovica 28a, 11000 Belgrade. Legal name SKYEVENTS D.O.O., maticni broj 20115556, PIB 104205095. NOT fully confirmed as the tender winner: name, city and street match, but the site never mentions Expo 2027 and lists the legal name without BEOGRAD. Verify against APR before treating as certain."
       },
       {
-        "name": "SKYEVENTS DOO Beograd",
-        "role": "Framework contractor",
-        "channel": "contact not verified",
-        "type": "route",
-        "note": ""
+        "name": "EXPO 2027 d.o.o. Beograd",
+        "role": "Contracting authority, general enquiries",
+        "channel": "info@expobelgrade2027.org",
+        "type": "email",
+        "note": "Director named in press coverage is Danilo Jerinic. Registered at Kralja Milana 5, 11000 Belgrade."
+      },
+      {
+        "name": "EXPO 2027 commercial team",
+        "role": "Sponsorship and partnership letters of intent only, explicitly not a public call",
+        "channel": "komercijalizacija@expobelgrade2027.org",
+        "type": "email",
+        "note": "Not a performer route."
       }
     ],
     "expo-germany-messe-duesseldorf-pavilion": [
@@ -9461,6 +9522,15 @@
         "channel": "via ESBD / BidNet listing",
         "type": "list",
         "note": "No named buyer"
+      }
+    ],
+    "expo-2027-collaborator-open-call": [
+      {
+        "name": "Global Pavilion team",
+        "role": "Receives Collaborator Open Call submissions",
+        "channel": "theglobalpavilion@expobelgrade2027.org",
+        "type": "email",
+        "note": "Published on the open call page."
       }
     ]
   },
@@ -9990,12 +10060,12 @@
     },
     "expo-belgrade-skyevents-artists-framework": {
       "months": [
-        11,
-        12,
-        1
+        1,
+        2,
+        3
       ],
-      "label": "Nov–Jan",
-      "why": "Programme being built for May 2027 opening."
+      "label": "Jan-Mar",
+      "why": "Programme for a 15 May 2027 opening gets locked in the first quarter. Later than March and the 63 concert slate is likely full."
     },
     "expo-germany-messe-duesseldorf-pavilion": {
       "months": [

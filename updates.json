@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "2027-01-01",
-  "generated": "2027-01-01T00:40:00Z",
-  "note": "Expo 2027 Belgrade: Skyevents contact confirmed, Collaborator Open Call added.",
+  "version": "2027-01-01b",
+  "generated": "2027-01-01T01:00:00Z",
+  "note": "Expo 2027 Belgrade route and Skyevents contact; Art is Light Rome and G2 Eventi restored.",
   "dateChanges": [
     {
       "id": "alf",
@@ -6807,6 +6807,60 @@
         "https://expobelgrade2027.org/en/experience/collaboration-open-call",
         "https://expobelgrade2027.org/en/contact"
       ]
+    },
+    {
+      "id": "art-is-light-rome",
+      "name": "Art is Light (Gazometro, Rome)",
+      "org": "G2 Eventi (Casta Diva Group)",
+      "city": "Rome",
+      "country": "Italy",
+      "region": "Europe",
+      "category": "light",
+      "tier": "major",
+      "website": "https://artislight.com/",
+      "status": "invitation",
+      "eventWindow": "4 December 2026 to 9 January 2027 (~37 days)",
+      "moneyTier": "unknown",
+      "money": "",
+      "basis": "",
+      "fit": 4,
+      "what": "Large-scale light-art exhibition across the Gazometro Ostiense, Rome's disused gasworks district, roughly 80,000 sq m. Billed as over 20 international artists and over 60 works in three strands: Art is Gallery, a multimedia gallery inside the G3 industrial building; Art is Over Size, monumental installations on the industrial structures; and Art is Playable, immersive participatory work. Angelo Bonello's Luxometro returns on the gasometer frame for its 20th anniversary, and Michelangelo Pistoletto designed a multimedia skating rink.",
+      "selection": "Conceived and produced by G2 Eventi, artistic direction Angelo Bonello, creative direction Francesco Paolo Conticello, who is G2 Eventi's CEO and Chairman. No open call, bando or submission route published in any source checked.",
+      "scale": "20+ international artists, 60+ works, ~80,000 sq m industrial site",
+      "requirements": "Site-specific light or performance work able to hold its own against monumental industrial architecture. The Art is Gallery strand is inside the G3 building, so an indoor-only piece has a home here; the Over Size strand is on open-air industrial structures.",
+      "intel": "The entity to approach is G2 Eventi, not the Gazometro and not the city. G2 is the events arm of Casta Diva Group, an Italian production group listed on Euronext Growth Milan, which also produced the Cortina Paralympic closing ceremony and has partnered with Huawei on its Como summit. A commissioner of ceremony-scale spectacle, not only a festival curator, which is why they are also in the Clients tab. Real connection to lead with: Singularity has already played Rome. If this becomes annual, pitch in spring for the following winter.",
+      "warning": "Ouchhh's participation is NOT confirmed: not named in any source checked, though only some of the 20+ artists were announced. Not stated whether this is a one-off or annual. No business email or official company URL for G2 Eventi verified, so there is no route in until that is resolved.",
+      "spec": {
+        "mediums": [
+          "light",
+          "led",
+          "installation",
+          "performance",
+          "sculpture"
+        ],
+        "format": "installation",
+        "env": "mixed",
+        "runDays": 37,
+        "themes": [
+          "light art",
+          "industrial heritage",
+          "immersive"
+        ],
+        "gates": {
+          "residency": "USA-ok",
+          "invitation": true
+        },
+        "payMin": null,
+        "payMax": null
+      },
+      "applyUrl": "",
+      "applyLabel": "",
+      "sources": [
+        "https://www.wantedinrome.com/whatson/art-is-light-rome-hosts-giant-light-installations-and-multimedia-ice-rink.html",
+        "https://www.turismoroma.it/fr/node/179600",
+        "https://www.spqrdaily.it/il-gazometro-diventa-unopera-darte-a-roma-arriva-art-is-light-un-mese-di-luci-installazioni-e-creativita/",
+        "https://www.roma-events.it/2026/11/03/il-gazometro-si-illumina-a-roma-arriva-art-is-light/"
+      ]
     }
   ],
   "insights": [
@@ -8249,6 +8303,54 @@
         "https://www.cramer.com/about/",
         "https://www.cramer.com/services/event-production/"
       ]
+    },
+    {
+      "id": "corp-g2-eventi-casta-diva",
+      "name": "G2 Eventi (Casta Diva Group)",
+      "type": "corporate",
+      "city": "Rome",
+      "state": "",
+      "country": "Italy",
+      "region": "Europe",
+      "website": "",
+      "what": "G2 Eventi is the live-events arm of Casta Diva Group, an Italian production group listed on Euronext Growth Milan that also owns Artificio Italiano. It produces corporate events, multinational summits and large public ceremonies, and it conceived and produces the Art is Light exhibition at Rome's Gazometro. Its CEO and Chairman, Francesco Paolo Conticello, took creative direction on that project personally.",
+      "whyNow": "They ran a 20+ artist, 60+ work light-art festival at the Gazometro from 4 December 2026 to 9 January 2027, direct proof they commission large-scale light and installation work, and the group also produced the Cortina Paralympic closing ceremony, so ceremony-scale spectacle is within their remit.",
+      "heat": 4,
+      "timingWindow": "January to March 2027, after Art is Light closes on 9 January and while the next cycle is being planned",
+      "angle": "The festival is the proof, not the target. The bigger money is their corporate and ceremony work, so open on that rather than asking to be in Art is Light. Lead with the Rome connection, since Singularity has already played there, and with the indoor capability, because their Art is Gallery strand is inside the G3 industrial building. Do NOT offer the LED sphere for the Over Size strand or anything on the gasometer frame: those are open-air and the sphere is indoor only. Conticello is CEO, so aim for the events or production lead instead.",
+      "budgetSignal": "Publicly listed parent, national-scale ceremonies and multinational corporate summits. No figures published.",
+      "fitProjects": [
+        "singularity-ground",
+        "singularity-aerial",
+        "led-sphere-interactive"
+      ],
+      "signals": [
+        {
+          "kind": "event",
+          "text": "Produced Art is Light at the Gazometro, 20+ international artists and 60+ works, 4 Dec 2026 to 9 Jan 2027",
+          "date": "2026-12",
+          "source": "https://www.spqrdaily.it/il-gazometro-diventa-unopera-darte-a-roma-arriva-art-is-light-un-mese-di-luci-installazioni-e-creativita/"
+        },
+        {
+          "kind": "track-record",
+          "text": "Casta Diva Group was chosen to produce the Cortina Paralympic closing ceremony",
+          "date": null,
+          "source": "https://www.websim.it/azioni/small-mid-cap/notizie/casta-diva-scelta-per-la-cerimonia-di-chiusura-paralimpica-a-cortina/"
+        },
+        {
+          "kind": "track-record",
+          "text": "Repeat production partner for Huawei's Como summit",
+          "date": null,
+          "source": "https://www.websim.it/azioni/small-mid-cap/notizie/casta-diva-di-nuovo-partner-di-huawei-per-il-summit-comasco/"
+        }
+      ],
+      "contacts": [],
+      "warning": "No published business email and no verified official company URL yet. The only confirmed site is the festival's, artislight.com, which is not G2 Eventi's own. Do not pitch until a published business channel is verified. Headquarters city unconfirmed: Rome is where Art is Light sits, the parent group is Milan-listed.",
+      "sources": [
+        "https://www.spqrdaily.it/il-gazometro-diventa-unopera-darte-a-roma-arriva-art-is-light-un-mese-di-luci-installazioni-e-creativita/",
+        "https://www.turismoroma.it/fr/node/179600",
+        "https://www.websim.it/azioni/small-mid-cap/notizie/casta-diva-scelta-per-la-cerimonia-di-chiusura-paralimpica-a-cortina/"
+      ]
     }
   ],
   "contacts": {
@@ -9532,6 +9634,15 @@
         "type": "email",
         "note": "Published on the open call page."
       }
+    ],
+    "art-is-light-rome": [
+      {
+        "name": "G2 Eventi",
+        "role": "Producer and originator of Art is Light; the entity that selects and pays artists",
+        "channel": "unconfirmed",
+        "type": "unknown",
+        "note": "No business email or official URL verified. Conticello is CEO and Chairman and took creative direction; Angelo Bonello is artistic director. Resolve a published business channel before any approach."
+      }
     ]
   },
   "pitchWindows": {
@@ -10313,6 +10424,16 @@
       ],
       "label": "Jan–Mar",
       "why": "2026 RFP issued March for April."
+    },
+    "art-is-light-rome": {
+      "months": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "label": "Mar-Jun",
+      "why": "6-9 months ahead of a December opening, if the event proves annual."
     }
   }
 }
